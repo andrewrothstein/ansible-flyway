@@ -1,6 +1,6 @@
 ---
 # defaults file for flyway
-flyway_ver: 13.14.0
+flyway_ver: 13.15.0
 flyway_mirror: https://github.com/flyway/flyway/releases/download
 
 flyway_parent_install_dir: /usr/local
@@ -144,3 +144,5 @@ flyway_checksums:
   '13.13.0': sha256:59ff101f28ab92008db079c3b8321748cee42a0111d6b3156583fdadef2bd673
   # https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.tar.gz
   '13.14.0': sha256:cf68858af625a87efc00a113b80aa6af5a6d8de7f05d7199de3999c2cbd49919
+  # https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz
+  '13.15.0': sha256:6c16eec30fcc9b1f9f18b215d25ef6f8f58e0d1c057eae40d7196933c7480992
